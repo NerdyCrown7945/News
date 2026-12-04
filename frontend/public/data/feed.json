@@ -1,5 +1,47 @@
 [
   {
+    "id": "cf4c73d79350",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-03T14:00:00Z",
+    "topic": "ai",
+    "one_liner": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "cluster_id": "c-dab2e9733a"
+  },
+  {
+    "id": "ec02305e0a9f",
+    "title": "How we measure alignment",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-03T12:00:00Z",
+    "topic": "ai",
+    "one_liner": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "cluster_id": "c-ccca1cd507"
+  },
+  {
+    "id": "66a22631f353",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-03T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "cluster_id": "c-a9bc45aaa8"
+  },
+  {
     "id": "f2921a416040",
     "title": "The demand for frontier intelligence",
     "source": "OpenAI Blog",
@@ -182,20 +224,6 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
-  },
-  {
     "id": "99b93f3e1098",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
@@ -208,6 +236,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "cluster_id": "c-c69a4e98d7"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "ec442b764e04",
@@ -336,34 +378,6 @@
     "cluster_id": "c-93747d27d2"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
-    "id": "cb99e2baa62e",
-    "title": "See PR scans in action",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "cluster_id": "c-ebcb8d98e5"
-  },
-  {
     "id": "a2fb00344062",
     "title": "Get started with Daybreak Blue",
     "source": "OpenAI Blog",
@@ -378,6 +392,20 @@
     "cluster_id": "c-ef0b2b293b"
   },
   {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
+  },
+  {
     "id": "e29ac258c013",
     "title": "Explore the Codex Security Plugin",
     "source": "OpenAI Blog",
@@ -390,6 +418,20 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
+  },
+  {
+    "id": "cb99e2baa62e",
+    "title": "See PR scans in action",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e683d40fba10",
@@ -462,20 +504,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "6cab9c8cd383",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "cluster_id": "c-371d9c15ed"
-  },
-  {
     "id": "c7d3ecb00643",
     "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
@@ -488,6 +516,20 @@
     ],
     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "cluster_id": "c-3e754ad87f"
+  },
+  {
+    "id": "6cab9c8cd383",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "cluster_id": "c-371d9c15ed"
   },
   {
     "id": "549a77347d5e",
@@ -1344,20 +1386,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "598c6194c0d3",
-    "title": "Qodo builds context into AI code review with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/qodo-codex-plugin",
-    "cluster_id": "c-7e5c6c3e93"
-  },
-  {
     "id": "ff138f709a7e",
     "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
     "source": "OpenAI Blog",
@@ -1370,6 +1398,20 @@
     ],
     "url": "https://openai.com/index/dan-driscoll-joins-openai",
     "cluster_id": "c-3b88fbe7b9"
+  },
+  {
+    "id": "598c6194c0d3",
+    "title": "Qodo builds context into AI code review with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/qodo-codex-plugin",
+    "cluster_id": "c-7e5c6c3e93"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -1988,20 +2030,6 @@
     "cluster_id": "c-bc0cf9104e"
   },
   {
-    "id": "4a2f3ca18eb9",
-    "title": "Benefit Street Partners answers questions faster with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/benefit-street-partners",
-    "cluster_id": "c-e7d2942a55"
-  },
-  {
     "id": "9db4940a53f8",
     "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
     "source": "OpenAI Blog",
@@ -2014,6 +2042,20 @@
     ],
     "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
     "cluster_id": "c-e8d095e780"
+  },
+  {
+    "id": "4a2f3ca18eb9",
+    "title": "Benefit Street Partners answers questions faster with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-10-16T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/benefit-street-partners",
+    "cluster_id": "c-e7d2942a55"
   },
   {
     "id": "a72d1e4da6b0",
@@ -2056,47 +2098,5 @@
     ],
     "url": "https://openai.com/index/sullivan-cromwell",
     "cluster_id": "c-60bf79f06f"
-  },
-  {
-    "id": "a0e0fec2c2b5",
-    "title": "Amp puts AI agents to work beyond code with OpenAI models",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-14T12:00:00Z",
-    "topic": "ai",
-    "one_liner": "See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/amp-beyond-coding",
-    "cluster_id": "c-66b97d44ab"
-  },
-  {
-    "id": "24cc989c02db",
-    "title": "SentinelOne cuts malware analysis from weeks to hours",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-14T12:00:00Z",
-    "topic": "ai",
-    "one_liner": "With OpenAI Daybreak, SentinelOne cuts weeks of malware analysis to hours, creating capacity to investigate more threats.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/sentinelone",
-    "cluster_id": "c-a3861f1bea"
-  },
-  {
-    "id": "e181547094b0",
-    "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-14T07:00:00Z",
-    "topic": "ai",
-    "one_liner": "With GPT-6 Astra and GPT-6.1 Sol, Codex, and Daybreak for cybersecurity, this AI lab builds agents that focus for days and improve with use.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/third-moment-research",
-    "cluster_id": "c-7e36db0194"
   }
 ]

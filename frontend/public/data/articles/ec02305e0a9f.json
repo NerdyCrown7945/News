@@ -1,0 +1,24 @@
+{
+  "id": "ec02305e0a9f",
+  "title": "How we measure alignment",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-03T12:00:00Z",
+  "summary_lines": [
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing."
+  ],
+  "key_points": [
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
+    "We explain what each approach can reveal and where it falls short."
+  ],
+  "summary_lines_ko": [
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing."
+  ],
+  "key_points_ko": [
+    "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing.",
+    "We explain what each approach can reveal and where it falls short."
+  ],
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "related": []
+}

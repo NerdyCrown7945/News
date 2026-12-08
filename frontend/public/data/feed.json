@@ -266,20 +266,6 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
-  },
-  {
     "id": "99b93f3e1098",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
@@ -292,6 +278,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "cluster_id": "c-c69a4e98d7"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "ec442b764e04",
@@ -420,34 +420,6 @@
     "cluster_id": "c-93747d27d2"
   },
   {
-    "id": "e29ac258c013",
-    "title": "Explore the Codex Security Plugin",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "cluster_id": "c-adcf6754b6"
-  },
-  {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
-  },
-  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -476,6 +448,34 @@
     "cluster_id": "c-4f2541046b"
   },
   {
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
+  },
+  {
+    "id": "e29ac258c013",
+    "title": "Explore the Codex Security Plugin",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "cluster_id": "c-adcf6754b6"
+  },
+  {
     "id": "e683d40fba10",
     "title": "The Silent Consensus",
     "source": "OpenAI Blog",
@@ -490,20 +490,6 @@
     "cluster_id": "c-50ae503e4a"
   },
   {
-    "id": "9fa731b0ef6c",
-    "title": "Research acceleration: The jagged frontier",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T08:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "cluster_id": "c-0bd34349b9"
-  },
-  {
     "id": "b527b6f0ddce",
     "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
     "source": "OpenAI Blog",
@@ -516,6 +502,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/sumitomo-life",
     "cluster_id": "c-38d45bc835"
+  },
+  {
+    "id": "9fa731b0ef6c",
+    "title": "Research acceleration: The jagged frontier",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "cluster_id": "c-0bd34349b9"
   },
   {
     "id": "53f2a14376dd",
@@ -616,20 +616,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "0604bc2b50fc",
-    "title": "Astra for Law leads in legal intelligence",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2",
-    "cluster_id": "c-da58894d6d"
-  },
-  {
     "id": "58da9c66b145",
     "title": "Introducing OpenAI for Chile",
     "source": "OpenAI Blog",
@@ -642,6 +628,20 @@
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "cluster_id": "c-bd5c951bdd"
+  },
+  {
+    "id": "0604bc2b50fc",
+    "title": "Astra for Law leads in legal intelligence",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/astra-law-6-2",
+    "cluster_id": "c-da58894d6d"
   },
   {
     "id": "f26f2a4dfd6b",

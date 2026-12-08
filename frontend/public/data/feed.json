@@ -1,5 +1,47 @@
 [
   {
+    "id": "32a73805d662",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-08T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "cluster_id": "c-6121ce149e"
+  },
+  {
+    "id": "cc87b25e8611",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-08T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "cluster_id": "c-58a61fb01d"
+  },
+  {
+    "id": "9d8294588bf0",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-08T05:00:00Z",
+    "topic": "ai",
+    "one_liner": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "cluster_id": "c-2747058f32"
+  },
+  {
     "id": "819f28e69b8a",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "source": "OpenAI Blog",
@@ -280,20 +322,6 @@
     "cluster_id": "c-c69a4e98d7"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
-  },
-  {
     "id": "ec442b764e04",
     "title": "How Intentful uses dots to make more time for growth",
     "source": "OpenAI Blog",
@@ -306,6 +334,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/intentful-dots",
     "cluster_id": "c-0480d8e43a"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "1d0c151fefed",
@@ -434,20 +476,6 @@
     "cluster_id": "c-ebcb8d98e5"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
     "id": "a2fb00344062",
     "title": "Get started with Daybreak Blue",
     "source": "OpenAI Blog",
@@ -474,6 +502,20 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
+  },
+  {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
   },
   {
     "id": "e683d40fba10",
@@ -546,20 +588,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "6cab9c8cd383",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "cluster_id": "c-371d9c15ed"
-  },
-  {
     "id": "c7d3ecb00643",
     "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
@@ -572,6 +600,20 @@
     ],
     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "cluster_id": "c-3e754ad87f"
+  },
+  {
+    "id": "6cab9c8cd383",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "cluster_id": "c-371d9c15ed"
   },
   {
     "id": "549a77347d5e",
@@ -728,20 +770,6 @@
     "cluster_id": "c-0b1075df1c"
   },
   {
-    "id": "b0ded74e06b0",
-    "title": "Advancing computer-use agents for healthcare teams",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-16T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "Advancing computer-use agents for healthcare teams",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "cluster_id": "c-899c239f57"
-  },
-  {
     "id": "cfcc7acb02e9",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
     "source": "OpenAI Blog",
@@ -754,6 +782,20 @@
     ],
     "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "cluster_id": "c-3324354aa4"
+  },
+  {
+    "id": "b0ded74e06b0",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-16T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Advancing computer-use agents for healthcare teams",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "cluster_id": "c-899c239f57"
   },
   {
     "id": "e3915f7e4cf0",
@@ -2044,20 +2086,6 @@
     "cluster_id": "c-32e4f1243c"
   },
   {
-    "id": "1d7d75b47c31",
-    "title": "How Grupo Boticário uses AI to strengthen human connections",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/grupo-boticario",
-    "cluster_id": "c-d636a39c4f"
-  },
-  {
     "id": "827221925d8d",
     "title": "How Localiza reorganized work around generative AI",
     "source": "OpenAI Blog",
@@ -2070,33 +2098,5 @@
     ],
     "url": "https://openai.com/index/localiza-generative-ai",
     "cluster_id": "c-bc0cf9104e"
-  },
-  {
-    "id": "9db4940a53f8",
-    "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT plugin helped drive up to 10× growth in agent creation.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-    "cluster_id": "c-e8d095e780"
-  },
-  {
-    "id": "4a2f3ca18eb9",
-    "title": "Benefit Street Partners answers questions faster with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex for code review and faster follow-ups.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/benefit-street-partners",
-    "cluster_id": "c-e7d2942a55"
   }
 ]

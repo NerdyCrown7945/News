@@ -1,0 +1,20 @@
+{
+  "id": "32a73805d662",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-08T18:00:00Z",
+  "summary_lines": [
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  ],
+  "key_points": [
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  ],
+  "summary_lines_ko": [
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  ],
+  "key_points_ko": [
+    "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  ],
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "related": []
+}

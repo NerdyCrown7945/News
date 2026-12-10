@@ -1,5 +1,47 @@
 [
   {
+    "id": "550e879ddd76",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-09T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "cluster_id": "c-a11d4c0715"
+  },
+  {
+    "id": "cb517d005a38",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-09T16:00:00Z",
+    "topic": "ai",
+    "one_liner": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "cluster_id": "c-515127989d"
+  },
+  {
+    "id": "e76431827bf2",
+    "title": "How much water and electricity does AI use?",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-09T09:00:00Z",
+    "topic": "ai",
+    "one_liner": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "cluster_id": "c-5b69bfba6c"
+  },
+  {
     "id": "32a73805d662",
     "title": "Scaling a coordinated response to critical vulnerabilities",
     "source": "OpenAI Blog",
@@ -196,20 +238,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "f9f78bf75028",
-    "title": "Momentic builds software tests that adapt as products change",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "cluster_id": "c-4ca2766a34"
-  },
-  {
     "id": "472e764eb88a",
     "title": "Bringing dots to more people in ChatGPT",
     "source": "OpenAI Blog",
@@ -222,6 +250,20 @@
     ],
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "cluster_id": "c-aea83ba8d4"
+  },
+  {
+    "id": "f9f78bf75028",
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "cluster_id": "c-4ca2766a34"
   },
   {
     "id": "574d73863e27",
@@ -322,20 +364,6 @@
     "cluster_id": "c-c69a4e98d7"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
-  },
-  {
     "id": "7a6462e387eb",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
@@ -348,6 +376,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/ifood",
     "cluster_id": "c-f3050da894"
+  },
+  {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -462,32 +504,18 @@
     "cluster_id": "c-93747d27d2"
   },
   {
-    "id": "cb99e2baa62e",
-    "title": "See PR scans in action",
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
     "source": "OpenAI Blog",
     "published_at": "2026-11-19T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "cluster_id": "c-ebcb8d98e5"
-  },
-  {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
   },
   {
     "id": "e29ac258c013",
@@ -504,18 +532,32 @@
     "cluster_id": "c-adcf6754b6"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
     "source": "OpenAI Blog",
     "published_at": "2026-11-19T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
+  },
+  {
+    "id": "cb99e2baa62e",
+    "title": "See PR scans in action",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e683d40fba10",
@@ -532,20 +574,6 @@
     "cluster_id": "c-50ae503e4a"
   },
   {
-    "id": "b527b6f0ddce",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T08:00:00Z",
-    "topic": "ai",
-    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "cluster_id": "c-38d45bc835"
-  },
-  {
     "id": "9fa731b0ef6c",
     "title": "Research acceleration: The jagged frontier",
     "source": "OpenAI Blog",
@@ -558,6 +586,20 @@
     ],
     "url": "https://openai.com/index/research-acceleration-jagged-frontier",
     "cluster_id": "c-0bd34349b9"
+  },
+  {
+    "id": "b527b6f0ddce",
+    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "cluster_id": "c-38d45bc835"
   },
   {
     "id": "53f2a14376dd",
@@ -588,20 +630,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "c7d3ecb00643",
-    "title": "Advancing chip design with OpenAI models",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "cluster_id": "c-3e754ad87f"
-  },
-  {
     "id": "6cab9c8cd383",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "source": "OpenAI Blog",
@@ -614,6 +642,20 @@
     ],
     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "cluster_id": "c-371d9c15ed"
+  },
+  {
+    "id": "c7d3ecb00643",
+    "title": "Advancing chip design with OpenAI models",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "cluster_id": "c-3e754ad87f"
   },
   {
     "id": "549a77347d5e",
@@ -658,20 +700,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "58da9c66b145",
-    "title": "Introducing OpenAI for Chile",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "cluster_id": "c-bd5c951bdd"
-  },
-  {
     "id": "0604bc2b50fc",
     "title": "Astra for Law leads in legal intelligence",
     "source": "OpenAI Blog",
@@ -684,6 +712,20 @@
     ],
     "url": "https://openai.com/index/astra-law-6-2",
     "cluster_id": "c-da58894d6d"
+  },
+  {
+    "id": "58da9c66b145",
+    "title": "Introducing OpenAI for Chile",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "cluster_id": "c-bd5c951bdd"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -770,20 +812,6 @@
     "cluster_id": "c-0b1075df1c"
   },
   {
-    "id": "cfcc7acb02e9",
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-16T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "cluster_id": "c-3324354aa4"
-  },
-  {
     "id": "b0ded74e06b0",
     "title": "Advancing computer-use agents for healthcare teams",
     "source": "OpenAI Blog",
@@ -796,6 +824,20 @@
     ],
     "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "cluster_id": "c-899c239f57"
+  },
+  {
+    "id": "cfcc7acb02e9",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-16T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "cluster_id": "c-3324354aa4"
   },
   {
     "id": "e3915f7e4cf0",
@@ -2056,47 +2098,5 @@
     ],
     "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
     "cluster_id": "c-c74ccde91f"
-  },
-  {
-    "id": "7a364f356aab",
-    "title": "Advancing coding in low‑resource programming languages",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-19T12:00:00Z",
-    "topic": "ai",
-    "one_liner": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/low-resource-programming-languages",
-    "cluster_id": "c-f1a5cfd092"
-  },
-  {
-    "id": "65442e708214",
-    "title": "How Itaú is building generative AI for its entire customer base",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T19:00:00Z",
-    "topic": "ai",
-    "one_liner": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to customers and employees—in one of Brazil’s most regulated sectors.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/itau-generative-ai",
-    "cluster_id": "c-32e4f1243c"
-  },
-  {
-    "id": "827221925d8d",
-    "title": "How Localiza reorganized work around generative AI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-16T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/localiza-generative-ai",
-    "cluster_id": "c-bc0cf9104e"
   }
 ]

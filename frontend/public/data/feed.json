@@ -1,5 +1,61 @@
 [
   {
+    "id": "6038bf24f14a",
+    "title": "Investing in San Francisco",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-10T15:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "cluster_id": "c-885a549d9a"
+  },
+  {
+    "id": "26704865ba4f",
+    "title": "Honoring human rights defenders",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-10T14:00:00Z",
+    "topic": "ai",
+    "one_liner": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "cluster_id": "c-53b5e5c489"
+  },
+  {
+    "id": "869e6acd58c4",
+    "title": "Additional privacy information for Australian users",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-10T12:00:00Z",
+    "topic": "ai",
+    "one_liner": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/policies/au-privacy-information",
+    "cluster_id": "c-83122d664b"
+  },
+  {
+    "id": "f21ee4ef23ad",
+    "title": "Reconstructing molecular structures with AI",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-10T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "cluster_id": "c-ccd43ac1bc"
+  },
+  {
     "id": "550e879ddd76",
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "source": "OpenAI Blog",
@@ -364,20 +420,6 @@
     "cluster_id": "c-c69a4e98d7"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
-  },
-  {
     "id": "ec442b764e04",
     "title": "How Intentful uses dots to make more time for growth",
     "source": "OpenAI Blog",
@@ -390,6 +432,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/intentful-dots",
     "cluster_id": "c-0480d8e43a"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "1d0c151fefed",
@@ -504,18 +560,18 @@
     "cluster_id": "c-93747d27d2"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
+    "id": "cb99e2baa62e",
+    "title": "See PR scans in action",
     "source": "OpenAI Blog",
     "published_at": "2026-11-19T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e29ac258c013",
@@ -532,6 +588,20 @@
     "cluster_id": "c-adcf6754b6"
   },
   {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
+  },
+  {
     "id": "a2fb00344062",
     "title": "Get started with Daybreak Blue",
     "source": "OpenAI Blog",
@@ -544,20 +614,6 @@
     ],
     "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "cluster_id": "c-ef0b2b293b"
-  },
-  {
-    "id": "cb99e2baa62e",
-    "title": "See PR scans in action",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e683d40fba10",
@@ -700,20 +756,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "0604bc2b50fc",
-    "title": "Astra for Law leads in legal intelligence",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2",
-    "cluster_id": "c-da58894d6d"
-  },
-  {
     "id": "58da9c66b145",
     "title": "Introducing OpenAI for Chile",
     "source": "OpenAI Blog",
@@ -726,6 +768,20 @@
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "cluster_id": "c-bd5c951bdd"
+  },
+  {
+    "id": "0604bc2b50fc",
+    "title": "Astra for Law leads in legal intelligence",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/astra-law-6-2",
+    "cluster_id": "c-da58894d6d"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1512,20 +1568,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "ff138f709a7e",
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/dan-driscoll-joins-openai",
-    "cluster_id": "c-3b88fbe7b9"
-  },
-  {
     "id": "598c6194c0d3",
     "title": "Qodo builds context into AI code review with Codex",
     "source": "OpenAI Blog",
@@ -1538,6 +1580,20 @@
     ],
     "url": "https://openai.com/index/qodo-codex-plugin",
     "cluster_id": "c-7e5c6c3e93"
+  },
+  {
+    "id": "ff138f709a7e",
+    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dan-driscoll-joins-openai",
+    "cluster_id": "c-3b88fbe7b9"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -2042,61 +2098,5 @@
     ],
     "url": "https://openai.com/index/cloudflare-cyber",
     "cluster_id": "c-f0a5d48833"
-  },
-  {
-    "id": "b2deaf97c98c",
-    "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-21T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient public institutions.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/empowering-cyber-defenders",
-    "cluster_id": "c-9de60db028"
-  },
-  {
-    "id": "b3fcb2e42d32",
-    "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-20T10:00:00Z",
-    "topic": "ai",
-    "one_liner": "An independent Schlotzsky’s and Cinnabon franchisee cut menu repricing time by 95% and built a workflow that could free up $100K in cash flow.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/ted-taylor-restaurant",
-    "cluster_id": "c-5389960f6b"
-  },
-  {
-    "id": "a84b6a7bee5c",
-    "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-20T07:00:00Z",
-    "topic": "ai",
-    "one_liner": "Terminal X’s Eval Agent grades outputs against a 54-criterion rubric, catching 25% more deviances from a fund’s mandate with GPT-6.1 Sol.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/terminal-x",
-    "cluster_id": "c-403adc3a41"
-  },
-  {
-    "id": "dbaa90254253",
-    "title": "OpenAI acquires Orchestra Bio",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-20T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&D, helping biopharma teams accelerate drug development and advance new treatments.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-    "cluster_id": "c-c74ccde91f"
   }
 ]

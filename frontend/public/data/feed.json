@@ -1,5 +1,61 @@
 [
   {
+    "id": "3234257a61f6",
+    "title": "The judgement bubble",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "cluster_id": "c-f0b9b81cc6"
+  },
+  {
+    "id": "4474ad40f155",
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "cluster_id": "c-a1fea1e7a5"
+  },
+  {
+    "id": "b998739adf02",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "cluster_id": "c-0b7781ff7d"
+  },
+  {
+    "id": "6276ecf02783",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Enterprise AI use more than doubled in 2026, and agents spread across industries.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "cluster_id": "c-e0f3dddb7a"
+  },
+  {
     "id": "596894ac2d3e",
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "source": "OpenAI Blog",
@@ -56,18 +112,18 @@
     "cluster_id": "c-6b847cbe66"
   },
   {
-    "id": "b14c2b6f4293",
-    "title": "How teams across MIXI build software with Codex",
+    "id": "e7d1442e1656",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "source": "OpenAI Blog",
     "published_at": "2026-12-14T00:00:00Z",
     "topic": "ai",
-    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
+    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "cluster_id": "c-38977d31f6"
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "cluster_id": "c-a4c7a8f161"
   },
   {
     "id": "9c6dcac455d4",
@@ -84,18 +140,18 @@
     "cluster_id": "c-9d4f344bef"
   },
   {
-    "id": "e7d1442e1656",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "id": "b14c2b6f4293",
+    "title": "How teams across MIXI build software with Codex",
     "source": "OpenAI Blog",
     "published_at": "2026-12-14T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "cluster_id": "c-a4c7a8f161"
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "cluster_id": "c-38977d31f6"
   },
   {
     "id": "a0beaac744c1",
@@ -532,18 +588,18 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
+    "id": "99b93f3e1098",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "cluster_id": "c-c69a4e98d7"
   },
   {
     "id": "ec442b764e04",
@@ -560,18 +616,18 @@
     "cluster_id": "c-0480d8e43a"
   },
   {
-    "id": "99b93f3e1098",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "cluster_id": "c-c69a4e98d7"
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "1d0c151fefed",
@@ -686,34 +742,6 @@
     "cluster_id": "c-93747d27d2"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
-  },
-  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -740,6 +768,34 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
+  },
+  {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
+  },
+  {
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
   },
   {
     "id": "e683d40fba10",
@@ -882,20 +938,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "0604bc2b50fc",
-    "title": "Astra for Law leads in legal intelligence",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2",
-    "cluster_id": "c-da58894d6d"
-  },
-  {
     "id": "58da9c66b145",
     "title": "Introducing OpenAI for Chile",
     "source": "OpenAI Blog",
@@ -908,6 +950,20 @@
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "cluster_id": "c-bd5c951bdd"
+  },
+  {
+    "id": "0604bc2b50fc",
+    "title": "Astra for Law leads in legal intelligence",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/astra-law-6-2",
+    "cluster_id": "c-da58894d6d"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -2042,61 +2098,5 @@
     ],
     "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
     "cluster_id": "c-5ce7a8b53e"
-  },
-  {
-    "id": "c6099fc8919f",
-    "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-23T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Anima expands what care teams can do with OpenAI models, giving them more capacity to respond to patients.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/anima",
-    "cluster_id": "c-70fdb150d1"
-  },
-  {
-    "id": "15c1f8ef7a58",
-    "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-23T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-    "cluster_id": "c-ca8c51c5da"
-  },
-  {
-    "id": "27825e300358",
-    "title": "Build more responsive apps with the Decisions API",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-22T19:00:00Z",
-    "topic": "ai",
-    "one_liner": "Fast, focused, low-cost decisions for any application.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/decisions-api",
-    "cluster_id": "c-d872d1017f"
-  },
-  {
-    "id": "63c31ca523f9",
-    "title": "What FDE means at OpenAI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-22T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "What forward deployed engineering means at OpenAI",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/forward-deployed-engineering-means",
-    "cluster_id": "c-2fff25655f"
   }
 ]

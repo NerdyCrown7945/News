@@ -1,0 +1,20 @@
+{
+  "id": "b998739adf02",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-15T08:00:00Z",
+  "summary_lines": [
+    "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  ],
+  "key_points": [
+    "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  ],
+  "summary_lines_ko": [
+    "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  ],
+  "key_points_ko": [
+    "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  ],
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "related": []
+}

@@ -1,17 +1,31 @@
 [
   {
-    "id": "3234257a61f6",
-    "title": "The judgement bubble",
+    "id": "bab42aca1526",
+    "title": "How Deutsche Telekom turns conversation into connection",
     "source": "OpenAI Blog",
-    "published_at": "2026-12-15T18:00:00Z",
+    "published_at": "2026-12-16T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "one_liner": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "cluster_id": "c-f0b9b81cc6"
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "cluster_id": "c-7d04bff24f"
+  },
+  {
+    "id": "4c652b419848",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-16T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Brex is testing Daybreak in application security.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "cluster_id": "c-22ed7c62f1"
   },
   {
     "id": "4474ad40f155",
@@ -26,6 +40,20 @@
     ],
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "cluster_id": "c-a1fea1e7a5"
+  },
+  {
+    "id": "3234257a61f6",
+    "title": "The judgement bubble",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "cluster_id": "c-f0b9b81cc6"
   },
   {
     "id": "b998739adf02",
@@ -126,20 +154,6 @@
     "cluster_id": "c-a4c7a8f161"
   },
   {
-    "id": "9c6dcac455d4",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-14T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "cluster_id": "c-9d4f344bef"
-  },
-  {
     "id": "b14c2b6f4293",
     "title": "How teams across MIXI build software with Codex",
     "source": "OpenAI Blog",
@@ -152,6 +166,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/mixi-codex",
     "cluster_id": "c-38977d31f6"
+  },
+  {
+    "id": "9c6dcac455d4",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-14T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "cluster_id": "c-9d4f344bef"
   },
   {
     "id": "a0beaac744c1",
@@ -602,20 +630,6 @@
     "cluster_id": "c-c69a4e98d7"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
-  },
-  {
     "id": "7a6462e387eb",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
@@ -628,6 +642,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/ifood",
     "cluster_id": "c-f3050da894"
+  },
+  {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -742,6 +770,20 @@
     "cluster_id": "c-93747d27d2"
   },
   {
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
+  },
+  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -754,20 +796,6 @@
     ],
     "url": "https://openai.com/business/learn/pr-scans-demo",
     "cluster_id": "c-ebcb8d98e5"
-  },
-  {
-    "id": "e29ac258c013",
-    "title": "Explore the Codex Security Plugin",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "cluster_id": "c-adcf6754b6"
   },
   {
     "id": "4b08ec50268e",
@@ -784,18 +812,18 @@
     "cluster_id": "c-4f2541046b"
   },
   {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
+    "id": "e29ac258c013",
+    "title": "Explore the Codex Security Plugin",
     "source": "OpenAI Blog",
     "published_at": "2026-11-19T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "cluster_id": "c-adcf6754b6"
   },
   {
     "id": "e683d40fba10",
@@ -812,20 +840,6 @@
     "cluster_id": "c-50ae503e4a"
   },
   {
-    "id": "b527b6f0ddce",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T08:00:00Z",
-    "topic": "ai",
-    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "cluster_id": "c-38d45bc835"
-  },
-  {
     "id": "9fa731b0ef6c",
     "title": "Research acceleration: The jagged frontier",
     "source": "OpenAI Blog",
@@ -838,6 +852,20 @@
     ],
     "url": "https://openai.com/index/research-acceleration-jagged-frontier",
     "cluster_id": "c-0bd34349b9"
+  },
+  {
+    "id": "b527b6f0ddce",
+    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "cluster_id": "c-38d45bc835"
   },
   {
     "id": "53f2a14376dd",
@@ -868,20 +896,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "c7d3ecb00643",
-    "title": "Advancing chip design with OpenAI models",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "cluster_id": "c-3e754ad87f"
-  },
-  {
     "id": "6cab9c8cd383",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "source": "OpenAI Blog",
@@ -894,6 +908,20 @@
     ],
     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "cluster_id": "c-371d9c15ed"
+  },
+  {
+    "id": "c7d3ecb00643",
+    "title": "Advancing chip design with OpenAI models",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "cluster_id": "c-3e754ad87f"
   },
   {
     "id": "549a77347d5e",
@@ -938,20 +966,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "58da9c66b145",
-    "title": "Introducing OpenAI for Chile",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "cluster_id": "c-bd5c951bdd"
-  },
-  {
     "id": "0604bc2b50fc",
     "title": "Astra for Law leads in legal intelligence",
     "source": "OpenAI Blog",
@@ -964,6 +978,20 @@
     ],
     "url": "https://openai.com/index/astra-law-6-2",
     "cluster_id": "c-da58894d6d"
+  },
+  {
+    "id": "58da9c66b145",
+    "title": "Introducing OpenAI for Chile",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "cluster_id": "c-bd5c951bdd"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1680,20 +1708,6 @@
     "cluster_id": "c-f7f64ed6d2"
   },
   {
-    "id": "262cfa35f430",
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "cluster_id": "c-f66852c5b1"
-  },
-  {
     "id": "6fd6ad7938fa",
     "title": "Rewarding defenders with bigger bug bounties",
     "source": "OpenAI Blog",
@@ -1706,6 +1720,20 @@
     ],
     "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
     "cluster_id": "c-242959d90a"
+  },
+  {
+    "id": "262cfa35f430",
+    "title": "Preparing our next security sprint to harden OpenAI",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+    "cluster_id": "c-f66852c5b1"
   },
   {
     "id": "de4cf53f9db9",
@@ -1750,20 +1778,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "598c6194c0d3",
-    "title": "Qodo builds context into AI code review with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/qodo-codex-plugin",
-    "cluster_id": "c-7e5c6c3e93"
-  },
-  {
     "id": "ff138f709a7e",
     "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
     "source": "OpenAI Blog",
@@ -1776,6 +1790,20 @@
     ],
     "url": "https://openai.com/index/dan-driscoll-joins-openai",
     "cluster_id": "c-3b88fbe7b9"
+  },
+  {
+    "id": "598c6194c0d3",
+    "title": "Qodo builds context into AI code review with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/qodo-codex-plugin",
+    "cluster_id": "c-7e5c6c3e93"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -2070,33 +2098,5 @@
     ],
     "url": "https://openai.com/index/openai-cut-incident-investigation",
     "cluster_id": "c-eb5f70c550"
-  },
-  {
-    "id": "298c8de07d18",
-    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-23T17:00:00Z",
-    "topic": "ai",
-    "one_liner": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "cluster_id": "c-234200e610"
-  },
-  {
-    "id": "48e2274fdf2b",
-    "title": "Securing our frontier model training environment",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-23T10:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-    "cluster_id": "c-5ce7a8b53e"
   }
 ]

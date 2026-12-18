@@ -532,20 +532,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "f9f78bf75028",
-    "title": "Momentic builds software tests that adapt as products change",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "cluster_id": "c-4ca2766a34"
-  },
-  {
     "id": "472e764eb88a",
     "title": "Bringing dots to more people in ChatGPT",
     "source": "OpenAI Blog",
@@ -558,6 +544,20 @@
     ],
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "cluster_id": "c-aea83ba8d4"
+  },
+  {
+    "id": "f9f78bf75028",
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "cluster_id": "c-4ca2766a34"
   },
   {
     "id": "574d73863e27",
@@ -644,18 +644,18 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
+    "id": "99b93f3e1098",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "cluster_id": "c-c69a4e98d7"
   },
   {
     "id": "7a6462e387eb",
@@ -672,18 +672,18 @@
     "cluster_id": "c-f3050da894"
   },
   {
-    "id": "99b93f3e1098",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "cluster_id": "c-c69a4e98d7"
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -826,20 +826,6 @@
     "cluster_id": "c-ebcb8d98e5"
   },
   {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
-  },
-  {
     "id": "e29ac258c013",
     "title": "Explore the Codex Security Plugin",
     "source": "OpenAI Blog",
@@ -852,6 +838,20 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
+  },
+  {
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
   },
   {
     "id": "e683d40fba10",
@@ -924,20 +924,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "6cab9c8cd383",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "cluster_id": "c-371d9c15ed"
-  },
-  {
     "id": "c7d3ecb00643",
     "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
@@ -950,6 +936,20 @@
     ],
     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "cluster_id": "c-3e754ad87f"
+  },
+  {
+    "id": "6cab9c8cd383",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "cluster_id": "c-371d9c15ed"
   },
   {
     "id": "549a77347d5e",
@@ -994,20 +994,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "0604bc2b50fc",
-    "title": "Astra for Law leads in legal intelligence",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2",
-    "cluster_id": "c-da58894d6d"
-  },
-  {
     "id": "58da9c66b145",
     "title": "Introducing OpenAI for Chile",
     "source": "OpenAI Blog",
@@ -1020,6 +1006,20 @@
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "cluster_id": "c-bd5c951bdd"
+  },
+  {
+    "id": "0604bc2b50fc",
+    "title": "Astra for Law leads in legal intelligence",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/astra-law-6-2",
+    "cluster_id": "c-da58894d6d"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1736,20 +1736,6 @@
     "cluster_id": "c-f7f64ed6d2"
   },
   {
-    "id": "6fd6ad7938fa",
-    "title": "Rewarding defenders with bigger bug bounties",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "cluster_id": "c-242959d90a"
-  },
-  {
     "id": "262cfa35f430",
     "title": "Preparing our next security sprint to harden OpenAI",
     "source": "OpenAI Blog",
@@ -1762,6 +1748,20 @@
     ],
     "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
     "cluster_id": "c-f66852c5b1"
+  },
+  {
+    "id": "6fd6ad7938fa",
+    "title": "Rewarding defenders with bigger bug bounties",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+    "cluster_id": "c-242959d90a"
   },
   {
     "id": "de4cf53f9db9",

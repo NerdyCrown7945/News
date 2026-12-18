@@ -1,5 +1,47 @@
 [
   {
+    "id": "d7e1ba763c15",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "cluster_id": "c-ba6d7d7d72"
+  },
+  {
+    "id": "3aeade938fba",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "cluster_id": "c-0c58ce9138"
+  },
+  {
+    "id": "73dd2a7b8870",
+    "title": "Market beyond your means",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "cluster_id": "c-b2d35c8df2"
+  },
+  {
     "id": "7379159793ef",
     "title": "Global post-election report",
     "source": "OpenAI Blog",
@@ -168,18 +210,18 @@
     "cluster_id": "c-6b847cbe66"
   },
   {
-    "id": "b14c2b6f4293",
-    "title": "How teams across MIXI build software with Codex",
+    "id": "e7d1442e1656",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "source": "OpenAI Blog",
     "published_at": "2026-12-14T00:00:00Z",
     "topic": "ai",
-    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
+    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "cluster_id": "c-38977d31f6"
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "cluster_id": "c-a4c7a8f161"
   },
   {
     "id": "9c6dcac455d4",
@@ -196,18 +238,18 @@
     "cluster_id": "c-9d4f344bef"
   },
   {
-    "id": "e7d1442e1656",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "id": "b14c2b6f4293",
+    "title": "How teams across MIXI build software with Codex",
     "source": "OpenAI Blog",
     "published_at": "2026-12-14T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "cluster_id": "c-a4c7a8f161"
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "cluster_id": "c-38977d31f6"
   },
   {
     "id": "a0beaac744c1",
@@ -532,20 +574,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "472e764eb88a",
-    "title": "Bringing dots to more people in ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "cluster_id": "c-aea83ba8d4"
-  },
-  {
     "id": "f9f78bf75028",
     "title": "Momentic builds software tests that adapt as products change",
     "source": "OpenAI Blog",
@@ -558,6 +586,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/momentic",
     "cluster_id": "c-4ca2766a34"
+  },
+  {
+    "id": "472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "cluster_id": "c-aea83ba8d4"
   },
   {
     "id": "574d73863e27",
@@ -644,18 +686,18 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "99b93f3e1098",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "cluster_id": "c-c69a4e98d7"
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "7a6462e387eb",
@@ -672,18 +714,18 @@
     "cluster_id": "c-f3050da894"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
+    "id": "99b93f3e1098",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "cluster_id": "c-c69a4e98d7"
   },
   {
     "id": "1d0c151fefed",
@@ -812,20 +854,6 @@
     "cluster_id": "c-4f2541046b"
   },
   {
-    "id": "cb99e2baa62e",
-    "title": "See PR scans in action",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "cluster_id": "c-ebcb8d98e5"
-  },
-  {
     "id": "e29ac258c013",
     "title": "Explore the Codex Security Plugin",
     "source": "OpenAI Blog",
@@ -852,6 +880,20 @@
     ],
     "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "cluster_id": "c-ef0b2b293b"
+  },
+  {
+    "id": "cb99e2baa62e",
+    "title": "See PR scans in action",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e683d40fba10",
@@ -994,20 +1036,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "58da9c66b145",
-    "title": "Introducing OpenAI for Chile",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "cluster_id": "c-bd5c951bdd"
-  },
-  {
     "id": "0604bc2b50fc",
     "title": "Astra for Law leads in legal intelligence",
     "source": "OpenAI Blog",
@@ -1020,6 +1048,20 @@
     ],
     "url": "https://openai.com/index/astra-law-6-2",
     "cluster_id": "c-da58894d6d"
+  },
+  {
+    "id": "58da9c66b145",
+    "title": "Introducing OpenAI for Chile",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "cluster_id": "c-bd5c951bdd"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1736,20 +1778,6 @@
     "cluster_id": "c-f7f64ed6d2"
   },
   {
-    "id": "262cfa35f430",
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "cluster_id": "c-f66852c5b1"
-  },
-  {
     "id": "6fd6ad7938fa",
     "title": "Rewarding defenders with bigger bug bounties",
     "source": "OpenAI Blog",
@@ -1762,6 +1790,20 @@
     ],
     "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
     "cluster_id": "c-242959d90a"
+  },
+  {
+    "id": "262cfa35f430",
+    "title": "Preparing our next security sprint to harden OpenAI",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+    "cluster_id": "c-f66852c5b1"
   },
   {
     "id": "de4cf53f9db9",
@@ -2056,47 +2098,5 @@
     ],
     "url": "https://openai.com/index/introducing-gpt-6-1-terra",
     "cluster_id": "c-fb6e31d867"
-  },
-  {
-    "id": "f16aefe89a6e",
-    "title": "Working with academic communities to build scientific understanding",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-26T14:30:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-    "cluster_id": "c-6a85a29036"
-  },
-  {
-    "id": "1a1d4bf2fc11",
-    "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-26T13:45:00Z",
-    "topic": "ai",
-    "one_liner": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "cluster_id": "c-27ce58f4fd"
-  },
-  {
-    "id": "64d59b55a8fb",
-    "title": "ChatGPT’s expanding world of work",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-26T10:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-    "cluster_id": "c-b71aae0f53"
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "id": "d7e1ba763c15",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-18T08:00:00Z",
+  "summary_lines": [
+    "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  ],
+  "key_points": [
+    "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  ],
+  "summary_lines_ko": [
+    "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  ],
+  "key_points_ko": [
+    "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  ],
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "related": []
+}

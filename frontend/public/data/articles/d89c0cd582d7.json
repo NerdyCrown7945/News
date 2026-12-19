@@ -1,0 +1,24 @@
+{
+  "id": "d89c0cd582d7",
+  "title": "From better models to faster inference with Etched",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-18T00:00:00Z",
+  "summary_lines": [
+    "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  ],
+  "key_points": [
+    "OpenAI models sped up inference on Etched chips.",
+    "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  ],
+  "summary_lines_ko": [
+    "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  ],
+  "key_points_ko": [
+    "OpenAI models sped up inference on Etched chips.",
+    "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  ],
+  "url": "https://openai.com/index/faster-inference-with-etched",
+  "related": []
+}

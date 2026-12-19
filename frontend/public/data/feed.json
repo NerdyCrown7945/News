@@ -1,5 +1,19 @@
 [
   {
+    "id": "7937d54a3be5",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T11:30:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "cluster_id": "c-1227cfe55c"
+  },
+  {
     "id": "d7e1ba763c15",
     "title": "How we built Intelligent UI in ChatGPT",
     "source": "OpenAI Blog",
@@ -28,6 +42,34 @@
     "cluster_id": "c-0c58ce9138"
   },
   {
+    "id": "82e2ef08ecd1",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "cluster_id": "c-71afcb862d"
+  },
+  {
+    "id": "d0c14dbf5a76",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "cluster_id": "c-940c2f28d2"
+  },
+  {
     "id": "73dd2a7b8870",
     "title": "Market beyond your means",
     "source": "OpenAI Blog",
@@ -40,6 +82,20 @@
     ],
     "url": "https://openai.com/index/market-beyond-your-means",
     "cluster_id": "c-b2d35c8df2"
+  },
+  {
+    "id": "d89c0cd582d7",
+    "title": "From better models to faster inference with Etched",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI models sped up inference on Etched chips.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "cluster_id": "c-be3cc13970"
   },
   {
     "id": "7379159793ef",
@@ -98,20 +154,6 @@
     "cluster_id": "c-22ed7c62f1"
   },
   {
-    "id": "3234257a61f6",
-    "title": "The judgement bubble",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-15T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "cluster_id": "c-f0b9b81cc6"
-  },
-  {
     "id": "4474ad40f155",
     "title": "Dynamic Weird Machine Programming",
     "source": "OpenAI Blog",
@@ -124,6 +166,20 @@
     ],
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "cluster_id": "c-a1fea1e7a5"
+  },
+  {
+    "id": "3234257a61f6",
+    "title": "The judgement bubble",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "cluster_id": "c-f0b9b81cc6"
   },
   {
     "id": "b998739adf02",
@@ -210,6 +266,20 @@
     "cluster_id": "c-6b847cbe66"
   },
   {
+    "id": "b14c2b6f4293",
+    "title": "How teams across MIXI build software with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-14T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "cluster_id": "c-38977d31f6"
+  },
+  {
     "id": "e7d1442e1656",
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "source": "OpenAI Blog",
@@ -236,20 +306,6 @@
     ],
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "cluster_id": "c-9d4f344bef"
-  },
-  {
-    "id": "b14c2b6f4293",
-    "title": "How teams across MIXI build software with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-14T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "MIXI uses Codex to test mobile games and build tools across teams.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/mixi-codex",
-    "cluster_id": "c-38977d31f6"
   },
   {
     "id": "a0beaac744c1",
@@ -686,20 +742,6 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
-  },
-  {
     "id": "7a6462e387eb",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
@@ -726,6 +768,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "cluster_id": "c-c69a4e98d7"
+  },
+  {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -840,6 +896,20 @@
     "cluster_id": "c-93747d27d2"
   },
   {
+    "id": "cb99e2baa62e",
+    "title": "See PR scans in action",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "cluster_id": "c-ebcb8d98e5"
+  },
+  {
     "id": "4b08ec50268e",
     "title": "Deploying Daybreak Red",
     "source": "OpenAI Blog",
@@ -880,20 +950,6 @@
     ],
     "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "cluster_id": "c-ef0b2b293b"
-  },
-  {
-    "id": "cb99e2baa62e",
-    "title": "See PR scans in action",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/pr-scans-demo",
-    "cluster_id": "c-ebcb8d98e5"
   },
   {
     "id": "e683d40fba10",
@@ -966,20 +1022,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "c7d3ecb00643",
-    "title": "Advancing chip design with OpenAI models",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "cluster_id": "c-3e754ad87f"
-  },
-  {
     "id": "6cab9c8cd383",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "source": "OpenAI Blog",
@@ -992,6 +1034,20 @@
     ],
     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "cluster_id": "c-371d9c15ed"
+  },
+  {
+    "id": "c7d3ecb00643",
+    "title": "Advancing chip design with OpenAI models",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "cluster_id": "c-3e754ad87f"
   },
   {
     "id": "549a77347d5e",
@@ -1036,20 +1092,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "0604bc2b50fc",
-    "title": "Astra for Law leads in legal intelligence",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2",
-    "cluster_id": "c-da58894d6d"
-  },
-  {
     "id": "58da9c66b145",
     "title": "Introducing OpenAI for Chile",
     "source": "OpenAI Blog",
@@ -1062,6 +1104,20 @@
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "cluster_id": "c-bd5c951bdd"
+  },
+  {
+    "id": "0604bc2b50fc",
+    "title": "Astra for Law leads in legal intelligence",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/astra-law-6-2",
+    "cluster_id": "c-da58894d6d"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1148,20 +1204,6 @@
     "cluster_id": "c-0b1075df1c"
   },
   {
-    "id": "b0ded74e06b0",
-    "title": "Advancing computer-use agents for healthcare teams",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-16T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "Advancing computer-use agents for healthcare teams",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "cluster_id": "c-899c239f57"
-  },
-  {
     "id": "cfcc7acb02e9",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
     "source": "OpenAI Blog",
@@ -1174,6 +1216,20 @@
     ],
     "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "cluster_id": "c-3324354aa4"
+  },
+  {
+    "id": "b0ded74e06b0",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-16T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Advancing computer-use agents for healthcare teams",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "cluster_id": "c-899c239f57"
   },
   {
     "id": "e3915f7e4cf0",
@@ -1778,20 +1834,6 @@
     "cluster_id": "c-f7f64ed6d2"
   },
   {
-    "id": "6fd6ad7938fa",
-    "title": "Rewarding defenders with bigger bug bounties",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "cluster_id": "c-242959d90a"
-  },
-  {
     "id": "262cfa35f430",
     "title": "Preparing our next security sprint to harden OpenAI",
     "source": "OpenAI Blog",
@@ -1804,6 +1846,20 @@
     ],
     "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
     "cluster_id": "c-f66852c5b1"
+  },
+  {
+    "id": "6fd6ad7938fa",
+    "title": "Rewarding defenders with bigger bug bounties",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+    "cluster_id": "c-242959d90a"
   },
   {
     "id": "de4cf53f9db9",
@@ -1848,20 +1904,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "ff138f709a7e",
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/dan-driscoll-joins-openai",
-    "cluster_id": "c-3b88fbe7b9"
-  },
-  {
     "id": "598c6194c0d3",
     "title": "Qodo builds context into AI code review with Codex",
     "source": "OpenAI Blog",
@@ -1874,6 +1916,20 @@
     ],
     "url": "https://openai.com/index/qodo-codex-plugin",
     "cluster_id": "c-7e5c6c3e93"
+  },
+  {
+    "id": "ff138f709a7e",
+    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dan-driscoll-joins-openai",
+    "cluster_id": "c-3b88fbe7b9"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -2042,61 +2098,5 @@
     ],
     "url": "https://openai.com/index/retell-ai",
     "cluster_id": "c-8137d3c6c8"
-  },
-  {
-    "id": "a3a879144b29",
-    "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-27T07:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-    "cluster_id": "c-96ddbf3f32"
-  },
-  {
-    "id": "8cb333260a17",
-    "title": "How Check Point accelerates vulnerability research with Daybreak",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-27T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/check-point-daybreak",
-    "cluster_id": "c-b23d83bf63"
-  },
-  {
-    "id": "250e5d8f3024",
-    "title": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-26T22:00:00Z",
-    "topic": "ai",
-    "one_liner": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/greptile-code-review-codex-astra",
-    "cluster_id": "c-25c2cfaa6f"
-  },
-  {
-    "id": "1758535ac6be",
-    "title": "Introducing GPT-6.1 Terra",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-26T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "Delivering fast and capable computer use at scale",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-    "cluster_id": "c-fb6e31d867"
   }
 ]

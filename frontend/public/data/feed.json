@@ -1,5 +1,47 @@
 [
   {
+    "id": "6c6bf9729b70",
+    "title": "Introducing OpenAI Voyager",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T14:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/voyager",
+    "cluster_id": "c-880ddb592e"
+  },
+  {
+    "id": "161319e6b534",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "cluster_id": "c-a79275b49d"
+  },
+  {
+    "id": "f63c4d8b71c5",
+    "title": "The next generation of game development",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T05:44:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI used GPT-Ada to build two games in two weeks.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/next-generation-game-development",
+    "cluster_id": "c-eec7f169c5"
+  },
+  {
     "id": "7937d54a3be5",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "source": "OpenAI Blog",
@@ -42,6 +84,20 @@
     "cluster_id": "c-0c58ce9138"
   },
   {
+    "id": "73dd2a7b8870",
+    "title": "Market beyond your means",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "cluster_id": "c-b2d35c8df2"
+  },
+  {
     "id": "82e2ef08ecd1",
     "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "source": "OpenAI Blog",
@@ -68,20 +124,6 @@
     ],
     "url": "https://openai.com/business/customer-stories/qodo",
     "cluster_id": "c-940c2f28d2"
-  },
-  {
-    "id": "73dd2a7b8870",
-    "title": "Market beyond your means",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "cluster_id": "c-b2d35c8df2"
   },
   {
     "id": "d89c0cd582d7",
@@ -280,20 +322,6 @@
     "cluster_id": "c-38977d31f6"
   },
   {
-    "id": "e7d1442e1656",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-14T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "cluster_id": "c-a4c7a8f161"
-  },
-  {
     "id": "9c6dcac455d4",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
     "source": "OpenAI Blog",
@@ -306,6 +334,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "cluster_id": "c-9d4f344bef"
+  },
+  {
+    "id": "e7d1442e1656",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-14T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "cluster_id": "c-a4c7a8f161"
   },
   {
     "id": "a0beaac744c1",
@@ -630,20 +672,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "f9f78bf75028",
-    "title": "Momentic builds software tests that adapt as products change",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "cluster_id": "c-4ca2766a34"
-  },
-  {
     "id": "472e764eb88a",
     "title": "Bringing dots to more people in ChatGPT",
     "source": "OpenAI Blog",
@@ -656,6 +684,20 @@
     ],
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "cluster_id": "c-aea83ba8d4"
+  },
+  {
+    "id": "f9f78bf75028",
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "cluster_id": "c-4ca2766a34"
   },
   {
     "id": "574d73863e27",
@@ -742,20 +784,6 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "7a6462e387eb",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "How iFood scales coding agents across 15,000 repositories",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood",
-    "cluster_id": "c-f3050da894"
-  },
-  {
     "id": "99b93f3e1098",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
@@ -768,6 +796,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "cluster_id": "c-c69a4e98d7"
+  },
+  {
+    "id": "7a6462e387eb",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "How iFood scales coding agents across 15,000 repositories",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "cluster_id": "c-f3050da894"
   },
   {
     "id": "ec442b764e04",
@@ -910,20 +952,6 @@
     "cluster_id": "c-ebcb8d98e5"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
     "id": "e29ac258c013",
     "title": "Explore the Codex Security Plugin",
     "source": "OpenAI Blog",
@@ -936,6 +964,20 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
+  },
+  {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
   },
   {
     "id": "a2fb00344062",
@@ -1092,20 +1134,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "58da9c66b145",
-    "title": "Introducing OpenAI for Chile",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "cluster_id": "c-bd5c951bdd"
-  },
-  {
     "id": "0604bc2b50fc",
     "title": "Astra for Law leads in legal intelligence",
     "source": "OpenAI Blog",
@@ -1118,6 +1146,20 @@
     ],
     "url": "https://openai.com/index/astra-law-6-2",
     "cluster_id": "c-da58894d6d"
+  },
+  {
+    "id": "58da9c66b145",
+    "title": "Introducing OpenAI for Chile",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "cluster_id": "c-bd5c951bdd"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1904,20 +1946,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "598c6194c0d3",
-    "title": "Qodo builds context into AI code review with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/qodo-codex-plugin",
-    "cluster_id": "c-7e5c6c3e93"
-  },
-  {
     "id": "ff138f709a7e",
     "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
     "source": "OpenAI Blog",
@@ -1930,6 +1958,20 @@
     ],
     "url": "https://openai.com/index/dan-driscoll-joins-openai",
     "cluster_id": "c-3b88fbe7b9"
+  },
+  {
+    "id": "598c6194c0d3",
+    "title": "Qodo builds context into AI code review with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/qodo-codex-plugin",
+    "cluster_id": "c-7e5c6c3e93"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -2056,47 +2098,5 @@
     ],
     "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
     "cluster_id": "c-d393c007b7"
-  },
-  {
-    "id": "0dc3cf0b7c98",
-    "title": "The future of the firm",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-28T10:00:00Z",
-    "topic": "ai",
-    "one_liner": "How AI might enter the org chart—beneath, beside, and between us.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/the-future-of-the-firm",
-    "cluster_id": "c-24e333258a"
-  },
-  {
-    "id": "41c97fe8dc29",
-    "title": "Legora is building the agentic operating system for legal work",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-28T09:30:00Z",
-    "topic": "ai",
-    "one_liner": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/legora",
-    "cluster_id": "c-eb8ad63604"
-  },
-  {
-    "id": "d42fb1eb3362",
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-27T15:00:00Z",
-    "topic": "ai",
-    "one_liner": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/retell-ai",
-    "cluster_id": "c-8137d3c6c8"
   }
 ]

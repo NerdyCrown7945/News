@@ -42,6 +42,34 @@
     "cluster_id": "c-eec7f169c5"
   },
   {
+    "id": "1c9692f31592",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "cluster_id": "c-2670bb5b7c"
+  },
+  {
+    "id": "996a2b0ffaad",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "cluster_id": "c-035280a4cb"
+  },
+  {
     "id": "7937d54a3be5",
     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
     "source": "OpenAI Blog",
@@ -84,32 +112,18 @@
     "cluster_id": "c-0c58ce9138"
   },
   {
-    "id": "73dd2a7b8870",
-    "title": "Market beyond your means",
+    "id": "d89c0cd582d7",
+    "title": "From better models to faster inference with Etched",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "one_liner": "OpenAI models sped up inference on Etched chips.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "cluster_id": "c-b2d35c8df2"
-  },
-  {
-    "id": "82e2ef08ecd1",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "cluster_id": "c-71afcb862d"
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "cluster_id": "c-be3cc13970"
   },
   {
     "id": "d0c14dbf5a76",
@@ -126,18 +140,32 @@
     "cluster_id": "c-940c2f28d2"
   },
   {
-    "id": "d89c0cd582d7",
-    "title": "From better models to faster inference with Etched",
+    "id": "82e2ef08ecd1",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00Z",
     "topic": "ai",
-    "one_liner": "OpenAI models sped up inference on Etched chips.",
+    "one_liner": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "cluster_id": "c-be3cc13970"
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "cluster_id": "c-71afcb862d"
+  },
+  {
+    "id": "73dd2a7b8870",
+    "title": "Market beyond your means",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "cluster_id": "c-b2d35c8df2"
   },
   {
     "id": "7379159793ef",
@@ -196,20 +224,6 @@
     "cluster_id": "c-22ed7c62f1"
   },
   {
-    "id": "4474ad40f155",
-    "title": "Dynamic Weird Machine Programming",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-15T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "cluster_id": "c-a1fea1e7a5"
-  },
-  {
     "id": "3234257a61f6",
     "title": "The judgement bubble",
     "source": "OpenAI Blog",
@@ -222,6 +236,20 @@
     ],
     "url": "https://openai.com/index/the-judgement-bubble",
     "cluster_id": "c-f0b9b81cc6"
+  },
+  {
+    "id": "4474ad40f155",
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "cluster_id": "c-a1fea1e7a5"
   },
   {
     "id": "b998739adf02",
@@ -432,6 +460,20 @@
     ],
     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "cluster_id": "c-ccd43ac1bc"
+  },
+  {
+    "id": "2217be69bc00",
+    "title": "Firmware Vulnerability Research With Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-10T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "cluster_id": "c-77194f65ec"
   },
   {
     "id": "550e879ddd76",
@@ -672,20 +714,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "472e764eb88a",
-    "title": "Bringing dots to more people in ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "cluster_id": "c-aea83ba8d4"
-  },
-  {
     "id": "f9f78bf75028",
     "title": "Momentic builds software tests that adapt as products change",
     "source": "OpenAI Blog",
@@ -698,6 +726,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/momentic",
     "cluster_id": "c-4ca2766a34"
+  },
+  {
+    "id": "472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "cluster_id": "c-aea83ba8d4"
   },
   {
     "id": "574d73863e27",
@@ -784,6 +826,20 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
+  },
+  {
     "id": "99b93f3e1098",
     "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
@@ -810,20 +866,6 @@
     ],
     "url": "https://openai.com/business/customer-stories/ifood",
     "cluster_id": "c-f3050da894"
-  },
-  {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -938,6 +980,34 @@
     "cluster_id": "c-93747d27d2"
   },
   {
+    "id": "a2fb00344062",
+    "title": "Get started with Daybreak Blue",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "cluster_id": "c-ef0b2b293b"
+  },
+  {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
+  },
+  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -964,34 +1034,6 @@
     ],
     "url": "https://openai.com/business/learn/codex-security-plugin-demo",
     "cluster_id": "c-adcf6754b6"
-  },
-  {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
-    "id": "a2fb00344062",
-    "title": "Get started with Daybreak Blue",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "cluster_id": "c-ef0b2b293b"
   },
   {
     "id": "e683d40fba10",
@@ -1064,20 +1106,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "6cab9c8cd383",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "cluster_id": "c-371d9c15ed"
-  },
-  {
     "id": "c7d3ecb00643",
     "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
@@ -1090,6 +1118,20 @@
     ],
     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "cluster_id": "c-3e754ad87f"
+  },
+  {
+    "id": "6cab9c8cd383",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "cluster_id": "c-371d9c15ed"
   },
   {
     "id": "549a77347d5e",
@@ -1246,20 +1288,6 @@
     "cluster_id": "c-0b1075df1c"
   },
   {
-    "id": "cfcc7acb02e9",
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-16T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "cluster_id": "c-3324354aa4"
-  },
-  {
     "id": "b0ded74e06b0",
     "title": "Advancing computer-use agents for healthcare teams",
     "source": "OpenAI Blog",
@@ -1272,6 +1300,20 @@
     ],
     "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "cluster_id": "c-899c239f57"
+  },
+  {
+    "id": "cfcc7acb02e9",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-16T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "cluster_id": "c-3324354aa4"
   },
   {
     "id": "e3915f7e4cf0",
@@ -1876,20 +1918,6 @@
     "cluster_id": "c-f7f64ed6d2"
   },
   {
-    "id": "262cfa35f430",
-    "title": "Preparing our next security sprint to harden OpenAI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "cluster_id": "c-f66852c5b1"
-  },
-  {
     "id": "6fd6ad7938fa",
     "title": "Rewarding defenders with bigger bug bounties",
     "source": "OpenAI Blog",
@@ -1902,6 +1930,20 @@
     ],
     "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
     "cluster_id": "c-242959d90a"
+  },
+  {
+    "id": "262cfa35f430",
+    "title": "Preparing our next security sprint to harden OpenAI",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+    "cluster_id": "c-f66852c5b1"
   },
   {
     "id": "de4cf53f9db9",
@@ -1946,20 +1988,6 @@
     "cluster_id": "c-d6d1f714ac"
   },
   {
-    "id": "ff138f709a7e",
-    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/dan-driscoll-joins-openai",
-    "cluster_id": "c-3b88fbe7b9"
-  },
-  {
     "id": "598c6194c0d3",
     "title": "Qodo builds context into AI code review with Codex",
     "source": "OpenAI Blog",
@@ -1972,6 +2000,20 @@
     ],
     "url": "https://openai.com/index/qodo-codex-plugin",
     "cluster_id": "c-7e5c6c3e93"
+  },
+  {
+    "id": "ff138f709a7e",
+    "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dan-driscoll-joins-openai",
+    "cluster_id": "c-3b88fbe7b9"
   },
   {
     "id": "25cc4c9bb2e3",
@@ -2056,47 +2098,5 @@
     ],
     "url": "https://openai.com/index/ropes-gray-ai-diligence",
     "cluster_id": "c-2933e4cca0"
-  },
-  {
-    "id": "6750c2461412",
-    "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-29T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/credit-saison",
-    "cluster_id": "c-6e5c22c7eb"
-  },
-  {
-    "id": "bbd4d7a8dcb5",
-    "title": "Evernote turns AI-driven discovery into paid subscriptions",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-28T19:40:49Z",
-    "topic": "ai",
-    "one_liner": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/ads/customers/evernote",
-    "cluster_id": "c-27ff95ca32"
-  },
-  {
-    "id": "75e2017ed4c5",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-28T13:15:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-    "cluster_id": "c-d393c007b7"
   }
 ]

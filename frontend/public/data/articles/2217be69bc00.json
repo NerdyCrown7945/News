@@ -1,0 +1,20 @@
+{
+  "id": "2217be69bc00",
+  "title": "Firmware Vulnerability Research With Codex",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-10T00:00:00Z",
+  "summary_lines": [
+    "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+  ],
+  "key_points": [
+    "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+  ],
+  "summary_lines_ko": [
+    "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+  ],
+  "key_points_ko": [
+    "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+  ],
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "related": []
+}

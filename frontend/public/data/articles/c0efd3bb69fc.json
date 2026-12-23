@@ -1,0 +1,24 @@
+{
+  "id": "c0efd3bb69fc",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "OpenAI Blog",
+  "published_at": "2026-12-22T12:00:00Z",
+  "summary_lines": [
+    "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "OpenAI uses safety cases to decide when to start or pause a training run."
+  ],
+  "key_points": [
+    "OpenAI uses safety cases to decide when to start or pause a training run.",
+    "We explain how teams assess alignment, containment, and monitoring."
+  ],
+  "summary_lines_ko": [
+    "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "OpenAI uses safety cases to decide when to start or pause a training run."
+  ],
+  "key_points_ko": [
+    "OpenAI uses safety cases to decide when to start or pause a training run.",
+    "We explain how teams assess alignment, containment, and monitoring."
+  ],
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "related": []
+}

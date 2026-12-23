@@ -1,5 +1,33 @@
 [
   {
+    "id": "aeb6ccc70b9b",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-22T19:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "cluster_id": "c-3aec2abacb"
+  },
+  {
+    "id": "c0efd3bb69fc",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-22T12:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI uses safety cases to decide when to start or pause a training run.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "cluster_id": "c-ea78913296"
+  },
+  {
     "id": "28d968d7b7b0",
     "title": "Opening an OpenAI Office in Canada",
     "source": "OpenAI Blog",
@@ -126,18 +154,18 @@
     "cluster_id": "c-0c58ce9138"
   },
   {
-    "id": "82e2ef08ecd1",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "id": "d89c0cd582d7",
+    "title": "From better models to faster inference with Etched",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "one_liner": "OpenAI models sped up inference on Etched chips.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "cluster_id": "c-71afcb862d"
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "cluster_id": "c-be3cc13970"
   },
   {
     "id": "73dd2a7b8870",
@@ -154,18 +182,18 @@
     "cluster_id": "c-b2d35c8df2"
   },
   {
-    "id": "d89c0cd582d7",
-    "title": "From better models to faster inference with Etched",
+    "id": "82e2ef08ecd1",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "source": "OpenAI Blog",
     "published_at": "2026-12-18T00:00:00Z",
     "topic": "ai",
-    "one_liner": "OpenAI models sped up inference on Etched chips.",
+    "one_liner": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/index/faster-inference-with-etched",
-    "cluster_id": "c-be3cc13970"
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "cluster_id": "c-71afcb862d"
   },
   {
     "id": "d0c14dbf5a76",
@@ -238,20 +266,6 @@
     "cluster_id": "c-22ed7c62f1"
   },
   {
-    "id": "3234257a61f6",
-    "title": "The judgement bubble",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-15T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "cluster_id": "c-f0b9b81cc6"
-  },
-  {
     "id": "4474ad40f155",
     "title": "Dynamic Weird Machine Programming",
     "source": "OpenAI Blog",
@@ -264,6 +278,20 @@
     ],
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "cluster_id": "c-a1fea1e7a5"
+  },
+  {
+    "id": "3234257a61f6",
+    "title": "The judgement bubble",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "cluster_id": "c-f0b9b81cc6"
   },
   {
     "id": "b998739adf02",
@@ -728,20 +756,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "472e764eb88a",
-    "title": "Bringing dots to more people in ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "cluster_id": "c-aea83ba8d4"
-  },
-  {
     "id": "f9f78bf75028",
     "title": "Momentic builds software tests that adapt as products change",
     "source": "OpenAI Blog",
@@ -754,6 +768,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/momentic",
     "cluster_id": "c-4ca2766a34"
+  },
+  {
+    "id": "472e764eb88a",
+    "title": "Bringing dots to more people in ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Dots are now available with ChatGPT Plus worldwide.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "cluster_id": "c-aea83ba8d4"
   },
   {
     "id": "574d73863e27",
@@ -840,6 +868,20 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-24T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
+  },
+  {
     "id": "7a6462e387eb",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "source": "OpenAI Blog",
@@ -866,20 +908,6 @@
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "cluster_id": "c-c69a4e98d7"
-  },
-  {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-24T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -994,6 +1022,20 @@
     "cluster_id": "c-93747d27d2"
   },
   {
+    "id": "e29ac258c013",
+    "title": "Explore the Codex Security Plugin",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "cluster_id": "c-adcf6754b6"
+  },
+  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -1034,20 +1076,6 @@
     ],
     "url": "https://openai.com/business/learn/deploying-daybreak-red",
     "cluster_id": "c-4f2541046b"
-  },
-  {
-    "id": "e29ac258c013",
-    "title": "Explore the Codex Security Plugin",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "cluster_id": "c-adcf6754b6"
   },
   {
     "id": "e683d40fba10",
@@ -1120,20 +1148,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "c7d3ecb00643",
-    "title": "Advancing chip design with OpenAI models",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-    "cluster_id": "c-3e754ad87f"
-  },
-  {
     "id": "6cab9c8cd383",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "source": "OpenAI Blog",
@@ -1146,6 +1160,20 @@
     ],
     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "cluster_id": "c-371d9c15ed"
+  },
+  {
+    "id": "c7d3ecb00643",
+    "title": "Advancing chip design with OpenAI models",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "cluster_id": "c-3e754ad87f"
   },
   {
     "id": "549a77347d5e",
@@ -2070,33 +2098,5 @@
     ],
     "url": "https://openai.com/index/fair-use-benefits-everyone",
     "cluster_id": "c-ecf27b728f"
-  },
-  {
-    "id": "7bf0065ceb16",
-    "title": "An updated Model Spec for more capable and beneficial AI",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-29T17:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/updated-model-spec",
-    "cluster_id": "c-ea5c449761"
-  },
-  {
-    "id": "d28967fce9c6",
-    "title": "How we detect frontier model misalignment",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-29T09:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "cluster_id": "c-3a3ae8c54c"
   }
 ]

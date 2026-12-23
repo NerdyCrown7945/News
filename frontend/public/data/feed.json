@@ -1,5 +1,19 @@
 [
   {
+    "id": "47c8b3394061",
+    "title": "Animating worlds",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-23T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/animating-worlds",
+    "cluster_id": "c-a54713c404"
+  },
+  {
     "id": "aeb6ccc70b9b",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "source": "OpenAI Blog",
@@ -84,20 +98,6 @@
     "cluster_id": "c-eec7f169c5"
   },
   {
-    "id": "1c9692f31592",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-21T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "cluster_id": "c-2670bb5b7c"
-  },
-  {
     "id": "996a2b0ffaad",
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "source": "OpenAI Blog",
@@ -110,6 +110,20 @@
     ],
     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "cluster_id": "c-035280a4cb"
+  },
+  {
+    "id": "1c9692f31592",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-21T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "cluster_id": "c-2670bb5b7c"
   },
   {
     "id": "7937d54a3be5",
@@ -266,20 +280,6 @@
     "cluster_id": "c-22ed7c62f1"
   },
   {
-    "id": "4474ad40f155",
-    "title": "Dynamic Weird Machine Programming",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-15T18:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "cluster_id": "c-a1fea1e7a5"
-  },
-  {
     "id": "3234257a61f6",
     "title": "The judgement bubble",
     "source": "OpenAI Blog",
@@ -292,6 +292,20 @@
     ],
     "url": "https://openai.com/index/the-judgement-bubble",
     "cluster_id": "c-f0b9b81cc6"
+  },
+  {
+    "id": "4474ad40f155",
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-15T18:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "cluster_id": "c-a1fea1e7a5"
   },
   {
     "id": "b998739adf02",
@@ -378,20 +392,6 @@
     "cluster_id": "c-6b847cbe66"
   },
   {
-    "id": "9c6dcac455d4",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-14T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "cluster_id": "c-9d4f344bef"
-  },
-  {
     "id": "e7d1442e1656",
     "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
     "source": "OpenAI Blog",
@@ -404,6 +404,20 @@
     ],
     "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "cluster_id": "c-a4c7a8f161"
+  },
+  {
+    "id": "9c6dcac455d4",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-14T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "cluster_id": "c-9d4f344bef"
   },
   {
     "id": "b14c2b6f4293",
@@ -756,20 +770,6 @@
     "cluster_id": "c-035548512b"
   },
   {
-    "id": "f9f78bf75028",
-    "title": "Momentic builds software tests that adapt as products change",
-    "source": "OpenAI Blog",
-    "published_at": "2026-12-02T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/momentic",
-    "cluster_id": "c-4ca2766a34"
-  },
-  {
     "id": "472e764eb88a",
     "title": "Bringing dots to more people in ChatGPT",
     "source": "OpenAI Blog",
@@ -782,6 +782,20 @@
     ],
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "cluster_id": "c-aea83ba8d4"
+  },
+  {
+    "id": "f9f78bf75028",
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "OpenAI Blog",
+    "published_at": "2026-12-02T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "cluster_id": "c-4ca2766a34"
   },
   {
     "id": "574d73863e27",
@@ -868,18 +882,18 @@
     "cluster_id": "c-6cc22be2ee"
   },
   {
-    "id": "ec442b764e04",
-    "title": "How Intentful uses dots to make more time for growth",
+    "id": "99b93f3e1098",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "cluster_id": "c-0480d8e43a"
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "cluster_id": "c-c69a4e98d7"
   },
   {
     "id": "7a6462e387eb",
@@ -896,18 +910,18 @@
     "cluster_id": "c-f3050da894"
   },
   {
-    "id": "99b93f3e1098",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "id": "ec442b764e04",
+    "title": "How Intentful uses dots to make more time for growth",
     "source": "OpenAI Blog",
     "published_at": "2026-11-24T00:00:00Z",
     "topic": "ai",
-    "one_liner": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "one_liner": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
     "tags": [
       "llm",
       "research"
     ],
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "cluster_id": "c-c69a4e98d7"
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "cluster_id": "c-0480d8e43a"
   },
   {
     "id": "1d0c151fefed",
@@ -1036,6 +1050,20 @@
     "cluster_id": "c-adcf6754b6"
   },
   {
+    "id": "4b08ec50268e",
+    "title": "Deploying Daybreak Red",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-19T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "cluster_id": "c-4f2541046b"
+  },
+  {
     "id": "cb99e2baa62e",
     "title": "See PR scans in action",
     "source": "OpenAI Blog",
@@ -1064,20 +1092,6 @@
     "cluster_id": "c-ef0b2b293b"
   },
   {
-    "id": "4b08ec50268e",
-    "title": "Deploying Daybreak Red",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-19T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "cluster_id": "c-4f2541046b"
-  },
-  {
     "id": "e683d40fba10",
     "title": "The silent consensus",
     "source": "OpenAI Blog",
@@ -1092,20 +1106,6 @@
     "cluster_id": "c-50ae503e4a"
   },
   {
-    "id": "b527b6f0ddce",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T08:00:00Z",
-    "topic": "ai",
-    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/business/customer-stories/sumitomo-life",
-    "cluster_id": "c-38d45bc835"
-  },
-  {
     "id": "9fa731b0ef6c",
     "title": "Research acceleration: The jagged frontier",
     "source": "OpenAI Blog",
@@ -1118,6 +1118,20 @@
     ],
     "url": "https://openai.com/index/research-acceleration-jagged-frontier",
     "cluster_id": "c-0bd34349b9"
+  },
+  {
+    "id": "b527b6f0ddce",
+    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T08:00:00Z",
+    "topic": "ai",
+    "one_liner": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "cluster_id": "c-38d45bc835"
   },
   {
     "id": "53f2a14376dd",
@@ -1148,20 +1162,6 @@
     "cluster_id": "c-9dfa9e29dc"
   },
   {
-    "id": "6cab9c8cd383",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-18T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-    "cluster_id": "c-371d9c15ed"
-  },
-  {
     "id": "c7d3ecb00643",
     "title": "Advancing chip design with OpenAI models",
     "source": "OpenAI Blog",
@@ -1174,6 +1174,20 @@
     ],
     "url": "https://openai.com/index/advancing-chip-design-with-our-models",
     "cluster_id": "c-3e754ad87f"
+  },
+  {
+    "id": "6cab9c8cd383",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-18T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "cluster_id": "c-371d9c15ed"
   },
   {
     "id": "549a77347d5e",
@@ -1218,20 +1232,6 @@
     "cluster_id": "c-134adf0086"
   },
   {
-    "id": "58da9c66b145",
-    "title": "Introducing OpenAI for Chile",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-17T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile",
-    "cluster_id": "c-bd5c951bdd"
-  },
-  {
     "id": "0604bc2b50fc",
     "title": "Astra for Law leads in legal intelligence",
     "source": "OpenAI Blog",
@@ -1244,6 +1244,20 @@
     ],
     "url": "https://openai.com/index/astra-law-6-2",
     "cluster_id": "c-da58894d6d"
+  },
+  {
+    "id": "58da9c66b145",
+    "title": "Introducing OpenAI for Chile",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-17T00:00:00Z",
+    "topic": "ai",
+    "one_liner": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "cluster_id": "c-bd5c951bdd"
   },
   {
     "id": "f26f2a4dfd6b",
@@ -1330,20 +1344,6 @@
     "cluster_id": "c-0b1075df1c"
   },
   {
-    "id": "b0ded74e06b0",
-    "title": "Advancing computer-use agents for healthcare teams",
-    "source": "OpenAI Blog",
-    "published_at": "2026-11-16T06:00:00Z",
-    "topic": "ai",
-    "one_liner": "Advancing computer-use agents for healthcare teams",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "cluster_id": "c-899c239f57"
-  },
-  {
     "id": "cfcc7acb02e9",
     "title": "More ways to move care forward with ChatGPT for Healthcare",
     "source": "OpenAI Blog",
@@ -1356,6 +1356,20 @@
     ],
     "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "cluster_id": "c-3324354aa4"
+  },
+  {
+    "id": "b0ded74e06b0",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "source": "OpenAI Blog",
+    "published_at": "2026-11-16T06:00:00Z",
+    "topic": "ai",
+    "one_liner": "Advancing computer-use agents for healthcare teams",
+    "tags": [
+      "llm",
+      "research"
+    ],
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "cluster_id": "c-899c239f57"
   },
   {
     "id": "e3915f7e4cf0",
@@ -2084,19 +2098,5 @@
     ],
     "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
     "cluster_id": "c-98a33d8141"
-  },
-  {
-    "id": "d2282bcce162",
-    "title": "Fair use benefits everyone",
-    "source": "OpenAI Blog",
-    "published_at": "2026-10-30T00:00:00Z",
-    "topic": "ai",
-    "one_liner": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-    "tags": [
-      "llm",
-      "research"
-    ],
-    "url": "https://openai.com/index/fair-use-benefits-everyone",
-    "cluster_id": "c-ecf27b728f"
   }
 ]
